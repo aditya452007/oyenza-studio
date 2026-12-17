@@ -1,6 +1,6 @@
 {
   "repo": "aditya452007/oyenza-studio",
-  "checked_at": "2026-12-16T01:36:25Z",
+  "checked_at": "2026-12-17T02:51:20Z",
   "since": "2026-11-12",
   "downloads": 14,
   "github_count": 14,
@@ -170,6 +170,10 @@
     },
     {
       "date": "2026-12-16",
+      "downloads": 0
+    },
+    {
+      "date": "2026-12-17",
       "downloads": 0
     }
   ]
